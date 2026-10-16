@@ -1,1 +1,2 @@
 Bienvenue dans le monde magnifique du jeu de rôle, où l'imagination est la seul règle de se magnifique univers. Vous voulez affronter des dragons avec des cuvettes de toillettes alors déja vous aller bien ? et sinon oui vous pouvez le faire.
+[[Histoire et chronologie du JDR]]
