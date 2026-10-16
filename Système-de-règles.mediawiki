@@ -1,0 +1,15 @@
+== Les systèmes de Règles dans le JDR ==
+
+Les règles d'un jeu de rôle constituent la machinerie invisible qui permet de trancher les situations d'incertitude et de déterminer si les actions des personnages réussissent ou échouent. Il existe de grandes familles de systèmes.
+
+=== 1. Le Système d20 ===
+* '''Principe :''' C'est le système le plus célèbre , notamment utilisé dans [[ Dungeons & Dragons]].
+* '''Mécanique :''' On lance un dé à 20 faces et on y ajoute un modificateur de compétence.
+* '''Résolution :''' Le total doit dépasser ou égaler un Seuil de Difficulté fixé par le Maître du jeu.
+
+=== 2. Le système de Pool de Dés ===
+* '''Principe :''' L'expertise d'un personnage se traduit par un nombre de dés à lancer en même temps.
+* '''Mécanique :''' On assemble un nombre de dés proportionnel à sa compétence et sa caractéristique.
+* '''Résolution :''' Chaque dé dépassant un chiffre cible compte comme un succès.
+
+=== 3. Les systèmes narratifs
