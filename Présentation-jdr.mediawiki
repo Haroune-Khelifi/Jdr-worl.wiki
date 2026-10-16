@@ -1,6 +1,6 @@
 == Qu'est-ce que le Jeu de Rôle ? ==
 
-Un '''jeu de rôle''' (souvent abrégé en '''JDR''') est un [jeu de société](https://fr.wikipedia.org/wiki/Jeu_de_soci%C3%A9t%C3%A9) de type coopératif et narratif dans lequel plusieurs joueurs incarnent les rôles de personnages fictifs dans un univers imaginaire. 
+Un '''jeu de rôle''' (souvent abrégé en '''JDR''') est un [https://fr.wikipedia.org/wiki/Jeu_de_soci%C3%A9t%C3%A9 jeu de société] de type coopératif et narratif dans lequel plusieurs joueurs incarnent les rôles de personnages fictifs dans un univers imaginaire. 
 
 Contrairement aux jeux de plateau traditionnels, le JDR repose principalement sur l' [[imagination]], la discussion, la négociation et l'interprétation théâtrale (roleplay) plutôt que sur la compétition pure.
 
