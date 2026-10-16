@@ -32,7 +32,7 @@ Le loisir se décline sous plusieurs formats principaux :
 Le JDR s'adapte à tous les thèmes de la fiction :
 * '''La Fantasy et le Médiéval-Fantastique''' : Le genre le plus célèbre, popularisé par des jeux comme [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Dungeons & Dragons].
 * '''La Science-Fiction''' : Exploration spatiale, cyberpunk ou space opera.
-* '''L'Horreur et le Fantastique Contemporain''' : Enquêtes occultes et survie face à l'inconnu (comme [[L'Appel de Cthulhu]]).
+* '''L'Horreur et le Fantastique Contemporain''' : Enquêtes occultes et survie face à l'inconnu (comme [https://fr.wikipedia.org/wiki/L%27Appel_de_Cthulhu L'Appel de Cthulhu]).
 
 == Voir aussi ==
 * [[Création de personnage]]
