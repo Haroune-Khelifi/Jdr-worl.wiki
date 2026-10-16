@@ -1,41 +1,115 @@
-== Qu'est-ce que le Jeu de Rôle ? ==
 
-Un '''jeu de rôle''' (souvent abrégé en '''JDR''') est un [https://fr.wikipedia.org/wiki/Jeu_de_soci%C3%A9t%C3%A9 jeu de société] de type coopératif et narratif dans lequel plusieurs joueurs incarnent les rôles de personnages fictifs dans un univers imaginaire. 
+== Qu'est-ce que le jeu de rôle ? ==
 
-Contrairement aux jeux de plateau traditionnels, le JDR repose principalement sur l'imagination, la discussion, la négociation et l'interprétation théâtrale (roleplay) plutôt que sur la compétition pure.
+Un '''jeu de rôle''' (souvent abrégé en '''JDR''') est un [https://fr.wikipedia.org/wiki/Jeu_de_société jeu de société] généralement coopératif et narratif dans lequel plusieurs participants incarnent des personnages fictifs et construisent ensemble une histoire dans un univers imaginaire ou inspiré du monde réel.
 
-== Le Rôle des Participants ==
+Contrairement à de nombreux jeux de plateau traditionnels, le JDR repose principalement sur '''l'imagination, la discussion, les décisions des joueurs et l'interprétation des personnages''' (''roleplay'') plutôt que sur la compétition.
 
-Une partie de jeu de rôle se compose généralement de deux types de participants :
+Il n'existe pas nécessairement de gagnant ou de perdant. L'objectif est avant tout de vivre une aventure collective dont le déroulement dépend des choix des participants.
 
-* '''Le Maître du Jeu (MJ)''' (ou le Maître incontestable dieux des dieux) : Il est l'arbitre, le narrateur et le créateur du monde. Il décrit les décors, interprète les personnages non-joueurs (PNJ), gère les monstres et applique les règles.
-* '''Les Joueurs (PJ)''' : Chacun incarne un unique personnage qu'il a créé (le Personnage Joueur). Il décide de ses actions, de ses paroles et de ses choix face aux situations présentées par le MJ.
+Pour découvrir comment ce loisir est apparu, consultez la page [[Histoire et la chronologie du JDR]].
 
-== Le Déroulement d'une Partie ==
+== Le rôle des participants ==
 
-Une partie se déroule sous forme de discussion interactive :
-# Le '''MJ''' décrit une situation ou un environnement.
-# Les '''joueurs''' décrivent ce que font leurs personnages.
-# Le '''MJ''' annonce les conséquences de ces actions. 
-# En cas d'incertitude (par exemple : tenter de crocheter une serrure ou de frapper un gobelin), le jeu utilise des '''règles et des dés''' (souvent des dés à 20 faces, dits $d20$) pour déterminer si l'action réussit ou échoue.
+Une partie de jeu de rôle traditionnelle se compose généralement de deux types de participants :
 
-== Les Différents Types de JDR ==
+* '''Le maître du jeu (MJ)''' (ou le « maître incontestable, dieu des dieux », pour les plus modestes) : il est l'arbitre et le narrateur de l'aventure. Il décrit les décors, interprète les personnages non-joueurs (PNJ), gère les créatures et applique les règles. Il prépare généralement les aventures et adapte le monde aux décisions des joueurs.
 
-Le loisir se décline sous plusieurs formats principaux :
+* '''Les joueurs''' : chacun incarne généralement un '''personnage joueur (PJ)''' qu'il a créé ou choisi. Il décide de ses actions, de ses paroles et de ses choix face aux situations présentées par le MJ.
 
-* '''Le JDR sur table (ou JDR papier)''' : Le format historique, joué autour d'une table avec des fiches de personnage, des crayons et des dés.
-* '''Le Grandeur Nature (GN)''' : Les joueurs se costument et jouent physiquement leurs rôles en se déplaçant dans des décors réels.
-* '''Le JDR en ligne''' : Pratiqué à distance via des logiciels de visioconférence et des plateformes virtuelles (*Virtual Tabletop*).
+Cependant, certains systèmes de jeu proposent une organisation différente, notamment des jeux sans maître du jeu ou avec une narration partagée entre les participants.
 
-== Les Genres Populaires ==
+Pour apprendre à créer votre propre personnage, consultez la page [[Création de personnage]].
 
-Le JDR s'adapte à tous les thèmes de la fiction :
-* '''La Fantasy et le Médiéval-Fantastique''' : Le genre le plus célèbre, popularisé par des jeux comme [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Dungeons & Dragons].
-* '''La Science-Fiction''' : Exploration spatiale, cyberpunk ou space opera.
-* '''L'Horreur et le Fantastique Contemporain''' : Enquêtes occultes et survie face à l'inconnu (comme [https://fr.wikipedia.org/wiki/L%27Appel_de_Cthulhu L'Appel de Cthulhu]).
+Si certains termes vous semblent inconnus, vous pouvez consulter le [[Lexique du JDR]].
+
+== Le déroulement d'une partie ==
+
+Une partie se déroule généralement sous forme de discussion interactive :
+
+# Le '''MJ''' décrit une situation, un environnement ou un événement.
+# Les '''joueurs''' expliquent ce que leurs personnages souhaitent faire.
+# Le '''MJ''' décrit les conséquences de leurs actions et les réactions du monde.
+# En cas d'incertitude, le jeu peut utiliser des '''règles et des dés''' pour déterminer la réussite ou l'échec d'une action.
+
+Par exemple, lorsqu'un personnage tente de crocheter une serrure, de négocier avec un marchand ou de combattre un gobelin, le système de jeu peut demander un lancer de dés.
+
+Certains jeux, comme [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Donjons et Dragons], utilisent fréquemment un dé à 20 faces ('''d20'''), tandis que d'autres emploient des dés à 6, 10 ou 100 faces.
+
+Il existe également des jeux de rôle qui utilisent des cartes ou des mécaniques narratives ne nécessitant aucun dé.
+
+Les règles varient donc selon le jeu pratiqué.
+
+Pour comprendre les différentes mécaniques, consultez la page [[Système de règles]].
+
+== Les différents types de JDR ==
+
+Le jeu de rôle se décline sous plusieurs formats principaux :
+
+* '''Le [https://fr.wikipedia.org/wiki/Jeu_de_rôle_sur_table JDR sur table] (ou JDR papier)''' : le format historique, joué autour d'une table avec des fiches de personnage, des crayons et généralement des dés. Les participants décrivent oralement les actions de leurs personnages.
+
+* '''Le [https://fr.wikipedia.org/wiki/Jeu_de_rôle_grandeur_nature grandeur nature (GN)]''' : les participants incarnent physiquement leurs personnages, souvent à l'aide de costumes et d'accessoires, dans des environnements réels ou aménagés.
+
+* '''Le JDR en ligne''' : il permet de jouer à distance grâce à des logiciels de communication et des plateformes de tables virtuelles (''Virtual Tabletop'' ou '''VTT''').
+
+Parmi les plateformes les plus connues, on retrouve [https://roll20.net/ Roll20] et [https://foundryvtt.com/ Foundry Virtual Tabletop].
+
+Ces différents formats permettent aux joueurs de vivre des aventures adaptées à leurs préférences et à leurs possibilités.
+
+== Les genres populaires ==
+
+Le jeu de rôle peut s'adapter à pratiquement tous les genres de fiction.
+
+Parmi les plus populaires, on retrouve :
+
+* '''La fantasy et le médiéval-fantastique''' : univers de magie, de dragons, de chevaliers et de créatures fantastiques. Ce genre a notamment été popularisé par [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Donjons et Dragons] et [https://fr.wikipedia.org/wiki/Pathfinder_(jeu_de_rôle) Pathfinder].
+
+* '''La science-fiction''' : exploration spatiale, technologies futuristes, voyages interstellaires et civilisations extraterrestres. On retrouve notamment des jeux comme [https://fr.wikipedia.org/wiki/Traveller_(jeu_de_rôle) Traveller].
+
+* '''L'horreur et le fantastique contemporain''' : enquêtes occultes, mystères et survie face à l'inconnu. Un exemple célèbre est [https://fr.wikipedia.org/wiki/L%27Appel_de_Cthulhu_(jeu_de_rôle) L'Appel de Cthulhu], inspiré des œuvres de H. P. Lovecraft.
+
+* '''Le cyberpunk''' : univers futuristes dans lesquels les technologies avancées côtoient les inégalités sociales, les mégacorporations et les augmentations cybernétiques. On peut notamment citer [https://fr.wikipedia.org/wiki/Shadowrun Shadowrun].
+
+* '''Le fantastique sombre (Dark Fantasy)''' : univers violents et dangereux, peuplés de créatures terrifiantes et de personnages confrontés à des dilemmes moraux. On retrouve par exemple [https://fr.wikipedia.org/wiki/Warhammer_Fantasy_Roleplay Warhammer Fantasy Roleplay].
+
+La seule véritable limite à la création d'un univers de jeu de rôle reste l'imagination de ses participants.
+
+== Conclusion ==
+
+Le jeu de rôle est avant tout une activité collective fondée sur '''l'imagination, la créativité et l'interprétation'''.
+
+Chaque participant contribue à construire une histoire unique, où les décisions des joueurs influencent directement le déroulement de l'aventure.
+
+Qu'il s'agisse d'affronter un dragon, d'explorer une planète inconnue ou de résoudre une enquête surnaturelle, le jeu de rôle offre une multitude de possibilités.
+
+'''Dans le jeu de rôle, vous n'êtes pas simplement spectateur d'une histoire : vous en devenez l'un des acteurs principaux.'''
+
+== Sources et références ==
+
+=== Définition et fonctionnement ===
+
+* [https://fr.wikipedia.org/wiki/Jeu_de_rôle_sur_table Wikipédia - Jeu de rôle sur table]
+* [https://fr.wikipedia.org/wiki/Jeu_de_société Wikipédia - Jeu de société]
+* [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Wikipédia - Donjons et Dragons]
+
+=== Les différents formats ===
+
+* [https://fr.wikipedia.org/wiki/Jeu_de_rôle_grandeur_nature Wikipédia - Jeu de rôle grandeur nature]
+* [https://roll20.net/ Site officiel - Roll20]
+* [https://foundryvtt.com/ Site officiel - Foundry Virtual Tabletop]
+
+=== Les univers et les genres ===
+
+* [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Wikipédia - Donjons et Dragons]
+* [https://fr.wikipedia.org/wiki/Pathfinder_(jeu_de_rôle) Wikipédia - Pathfinder]
+* [https://fr.wikipedia.org/wiki/Traveller_(jeu_de_rôle) Wikipédia - Traveller]
+* [https://fr.wikipedia.org/wiki/L%27Appel_de_Cthulhu_(jeu_de_rôle) Wikipédia - L'Appel de Cthulhu]
+* [https://fr.wikipedia.org/wiki/Shadowrun Wikipédia - Shadowrun]
+* [https://fr.wikipedia.org/wiki/Warhammer_Fantasy_Roleplay Wikipédia - Warhammer Fantasy Roleplay]
 
 == Voir aussi ==
+
+* [[Histoire et la chronologie du JDR]]
 * [[Création de personnage]]
 * [[Système de règles]]
 * [[Lexique du JDR]]
-
