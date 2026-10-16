@@ -8,7 +8,7 @@ Contrairement aux jeux de plateau traditionnels, le JDR repose principalement su
 
 Une partie de jeu de rôle se compose généralement de deux types de participants :
 
-* '''Le Maître du Jeu (MJ)''' (parfois appelé Conteur, Meneur, Gardien ou maître suprême selon les jdr) : Il est l'arbitre, le narrateur et le créateur du monde. Il décrit les décors, interprète les personnages non-joueurs (PNJ), gère les monstres et applique les règles.
+* '''Le Maître du Jeu (MJ)''' (parfois appelé Conteur, Meneur ou Gardien selon les univers) : Il est l'arbitre, le narrateur et le créateur du monde. Il décrit les décors, interprète les personnages non-joueurs (PNJ), gère les monstres et applique les règles.
 * '''Les Joueurs (PJ)''' : Chacun incarne un unique personnage qu'il a créé (le Personnage Joueur). Il décide de ses actions, de ses paroles et de ses choix face aux situations présentées par le MJ.
 
 == Le Déroulement d'une Partie ==
@@ -30,7 +30,7 @@ Le loisir se décline sous plusieurs formats principaux :
 == Les Genres Populaires ==
 
 Le JDR s'adapte à tous les thèmes de la fiction :
-* '''La Fantasy et le Médiéval-Fantastique''' : Le genre le plus célèbre, popularisé par des jeux comme [[Dungeons & Dragons]].
+* '''La Fantasy et le Médiéval-Fantastique''' : Le genre le plus célèbre, popularisé par des jeux comme [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Dungeons & Dragons].
 * '''La Science-Fiction''' : Exploration spatiale, cyberpunk ou space opera.
 * '''L'Horreur et le Fantastique Contemporain''' : Enquêtes occultes et survie face à l'inconnu (comme [[L'Appel de Cthulhu]]).
 
