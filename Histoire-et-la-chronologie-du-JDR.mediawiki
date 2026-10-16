@@ -1,1 +1,112 @@
-j
+
+'''Le jeu de rôle (JDR)''' est une activité dans laquelle les participants incarnent des personnages fictifs et vivent ensemble une aventure. Contrairement aux jeux traditionnels, il n'existe pas toujours de gagnant ou de perdant : l'objectif est avant tout de construire une histoire collective grâce à l'imagination, aux décisions des joueurs et aux règles du jeu.
+
+Pour découvrir les bases du jeu de rôle, consultez la page [[Présentation jdr]].
+
+== Les origines du jeu de rôle (1960-1973) ==
+
+Le jeu de rôle moderne trouve ses origines aux États-Unis, dans les années 1960, avec les '''[https://fr.wikipedia.org/wiki/Jeu_de_guerre wargames]''', des jeux de stratégie simulant des batailles militaires.
+
+En '''1969''', [https://fr.wikipedia.org/wiki/David_Wesely David Wesely] organise une partie appelée ''[https://fr.wikipedia.org/wiki/Braunstein_(jeu_de_rôle) Braunstein]'', dans laquelle chaque participant incarne un personnage possédant ses propres objectifs. Cette expérience constitue l'un des premiers précurseurs du jeu de rôle moderne.
+
+En '''1971''', [https://fr.wikipedia.org/wiki/Dave_Arneson Dave Arneson] développe ''[https://fr.wikipedia.org/wiki/Blackmoor Blackmoor]'', une campagne médiévale fantastique dans laquelle les joueurs explorent des donjons, affrontent des monstres et font évoluer leurs personnages.
+
+== La naissance de Donjons et Dragons (1974) ==
+
+En '''1974''', [https://fr.wikipedia.org/wiki/Gary_Gygax Gary Gygax] et [https://fr.wikipedia.org/wiki/Dave_Arneson Dave Arneson] créent '''[https://fr.wikipedia.org/wiki/Donjons_et_Dragons Donjons et Dragons]''' (''Dungeons & Dragons''), considéré comme le premier jeu de rôle sur table commercialisé.
+
+Inspiré des univers médiévaux fantastiques, il permet aux joueurs d'incarner des guerriers, des magiciens ou encore des prêtres. D'autres classes de personnages, comme les voleurs, apparaîtront dans les suppléments et éditions suivantes.
+
+Le jeu popularise plusieurs mécanismes fondamentaux :
+
+* '''Le maître du jeu''' : il décrit le monde et arbitre les actions.
+* '''Les dés''' : ils déterminent la réussite ou l'échec de certaines actions.
+* '''Les fiches de personnage''' : elles regroupent les caractéristiques des héros.
+* '''Les niveaux et l'expérience''' : ils permettent aux personnages de progresser.
+
+Pour comprendre plus précisément ces mécanismes, consultez les pages [[Système de règles]] et [[Création de personnage]].
+
+Son succès marque la naissance d'un nouveau genre de divertissement.
+
+== L'expansion du jeu de rôle (1975-1990) ==
+
+À la suite du succès de [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Donjons et Dragons], de nombreux jeux apparaissent, proposant des univers et des systèmes différents.
+
+Parmi les plus importants, on retrouve :
+
+* '''1977''' : ''[https://fr.wikipedia.org/wiki/Traveller_(jeu_de_rôle) Traveller]'', un jeu de rôle de science-fiction.
+* '''1978''' : ''[https://fr.wikipedia.org/wiki/RuneQuest RuneQuest]'', qui propose une autre approche du médiéval fantastique.
+* '''1981''' : ''[https://fr.wikipedia.org/wiki/L%27Appel_de_Cthulhu_(jeu_de_rôle) L'Appel de Cthulhu]'', inspiré des œuvres horrifiques de [https://fr.wikipedia.org/wiki/H._P._Lovecraft H. P. Lovecraft].
+
+=== Le jeu de rôle en France ===
+
+En France, le jeu de rôle se développe à partir de la fin des années 1970 et connaît une popularité croissante durant les années 1980.
+
+Le magazine ''[https://fr.wikipedia.org/wiki/Casus_Belli Casus Belli]'', lancé en '''1980''', contribue à faire connaître cette activité.
+
+Des jeux français apparaissent également, notamment ''[https://fr.wikipedia.org/wiki/L%27Ultime_Épreuve L'Ultime Épreuve]'' en '''1983''' et ''[https://fr.wikipedia.org/wiki/Rêve_de_Dragon Rêve de Dragon]'' en '''1985'''.
+
+== La diversification (1990-2010) ==
+
+Durant les années 1990, les jeux de rôle commencent à explorer des thématiques plus variées.
+
+En '''1991''', ''[https://fr.wikipedia.org/wiki/Vampire_:_La_Mascarade Vampire : la Mascarade]'' propose aux joueurs d'incarner des vampires dans un univers sombre, où les relations sociales, les intrigues politiques et les dilemmes moraux occupent une place importante.
+
+Les années 2000 voient également se développer les communautés de joueurs sur Internet, les outils numériques et de nouvelles façons de concevoir les règles.
+
+Le jeu de rôle ne se limite désormais plus aux combats contre des monstres : il peut raconter des histoires d'horreur, d'enquête, de science-fiction ou même de vie quotidienne.
+
+== Le renouveau du jeu de rôle (2010 à aujourd'hui) ==
+
+À partir des années 2010, le jeu de rôle connaît un regain de popularité grâce à Internet, aux plateformes de diffusion et aux nouvelles éditions de jeux célèbres.
+
+En '''2014''', la cinquième édition de ''[https://fr.wikipedia.org/wiki/Donjons_et_Dragons Donjons et Dragons]'' contribue à attirer une nouvelle génération de joueurs.
+
+En '''2015''', l'émission ''[https://en.wikipedia.org/wiki/Critical_Role Critical Role]'' popularise les '''[https://fr.wikipedia.org/wiki/Actual_play actual plays]''', des parties de jeu de rôle enregistrées ou diffusées en direct.
+
+=== La popularisation en France ===
+
+En France, des émissions comme ''[https://joueur-du-grenier.fandom.com/fr/wiki/Aventures Aventures]'' du [https://fr.wikipedia.org/wiki/Joueur_du_Grenier Joueur du Grenier] et ''[https://fr.wikipedia.org/wiki/Game_of_Rôles Game of Rôles]'' participent également à cette popularisation.
+
+=== Le jeu de rôle en ligne ===
+
+Les plateformes de jeu virtuelles, comme [https://fr.wikipedia.org/wiki/Roll20 Roll20] et [https://foundryvtt.com/ Foundry VTT], permettent aujourd'hui de jouer avec des personnes situées partout dans le monde.
+
+== Conclusion ==
+
+Depuis ses origines dans les jeux de stratégie militaire jusqu'aux grandes aventures diffusées sur Internet, le jeu de rôle n'a cessé d'évoluer.
+
+Aujourd'hui, il existe des milliers d'univers et de systèmes différents, mais le principe reste le même : '''permettre à chacun d'incarner un personnage et de participer à une histoire dont personne ne connaît totalement la fin.'''
+
+== Sources et références ==
+
+=== Les origines du jeu de rôle ===
+
+* [https://fr.wikipedia.org/wiki/Braunstein_(jeu_de_rôle) Wikipédia - Braunstein]
+* [https://fr.wikipedia.org/wiki/Dave_Arneson Wikipédia - Dave Arneson]
+* [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Wikipédia - Donjons et Dragons]
+
+=== Le développement du jeu de rôle ===
+
+* [https://fr.wikipedia.org/wiki/Traveller_(jeu_de_rôle) Wikipédia - Traveller]
+* [https://fr.wikipedia.org/wiki/RuneQuest Wikipédia - RuneQuest]
+* [https://fr.wikipedia.org/wiki/L%27Appel_de_Cthulhu_(jeu_de_rôle) Wikipédia - L'Appel de Cthulhu]
+* [https://fr.wikipedia.org/wiki/Casus_Belli Wikipédia - Casus Belli]
+* [https://fr.wikipedia.org/wiki/L%27Ultime_Épreuve Wikipédia - L'Ultime Épreuve]
+* [https://fr.wikipedia.org/wiki/Rêve_de_Dragon Wikipédia - Rêve de Dragon]
+* [https://fr.wikipedia.org/wiki/Vampire_:_La_Mascarade Wikipédia - Vampire : la Mascarade]
+
+=== Le jeu de rôle moderne ===
+
+* [https://fr.wikipedia.org/wiki/Actual_play Wikipédia - Actual play]
+* [https://fr.wikipedia.org/wiki/Game_of_Rôles Wikipédia - Game of Rôles]
+* [https://fr.wikipedia.org/wiki/Joueur_du_Grenier Wikipédia - Joueur du Grenier]
+* [https://fr.wikipedia.org/wiki/Roll20 Wikipédia - Roll20]
+* [https://foundryvtt.com/ Site officiel - Foundry VTT]
+
+== Pour aller plus loin ==
+
+* [[Présentation jdr]]
+* [[Création de personnage]]
+* [[Système de règles]]
+* [[Lexique du JDR]]
