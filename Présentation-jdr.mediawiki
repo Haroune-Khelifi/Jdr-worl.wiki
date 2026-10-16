@@ -1,2 +1,41 @@
-== Qu'est-ce que le Jeu de Rôle (jdr) ? ==
-Un '''jeu de rôle''' (souvent abrégé en '''JDR''') est un [[jeu de société]]
+== Qu'est-ce que le Jeu de Rôle ? ==
+
+Un '''jeu de rôle''' (souvent abrégé en '''JDR''') est un [[jeu de société]] de type coopératif et narratif dans lequel plusieurs joueurs incarnent les rôles de personnages fictifs dans un univers imaginaire. 
+
+Contrairement aux jeux de plateau traditionnels, le JDR repose principalement sur l' [[imagination]], la discussion, la négociation et l'interprétation théâtrale (roleplay) plutôt que sur la compétition pure.
+
+== Le Rôle des Participants ==
+
+Une partie de jeu de rôle se compose généralement de deux types de participants :
+
+* '''Le Maître du Jeu (MJ)''' (parfois appelé Conteur, Meneur ou Gardien selon les univers) : Il est l'arbitre, le narrateur et le créateur du monde. Il décrit les décors, interprète les personnages non-joueurs (PNJ), gère les monstres et applique les règles.
+* '''Les Joueurs (PJ)''' : Chacun incarne un unique personnage qu'il a créé (le Personnage Joueur). Il décide de ses actions, de ses paroles et de ses choix face aux situations présentées par le MJ.
+
+== Le Déroulement d'une Partie ==
+
+Une partie se déroule sous forme de discussion interactive :
+# Le '''MJ''' décrit une situation ou un environnement.
+# Les '''joueurs''' décrivent ce que font leurs personnages.
+# Le '''MJ''' annonce les conséquences de ces actions. 
+# En cas d'incertitude (par exemple : tenter de crocheter une serrure ou de frapper un gobelin), le jeu utilise des '''règles et des dés''' (souvent des dés à 20 faces, dits $d20$) pour déterminer si l'action réussit ou échoue.
+
+== Les Différents Types de JDR ==
+
+Le loisir se décline sous plusieurs formats principaux :
+
+* '''Le JDR sur table (ou JDR papier)''' : Le format historique, joué autour d'une table avec des fiches de personnage, des crayons et des dés.
+* '''Le Grandeur Nature (GN)''' : Les joueurs se costument et jouent physiquement leurs rôles en se déplaçant dans des décors réels.
+* '''Le JDR en ligne''' : Pratiqué à distance via des logiciels de visioconférence et des plateformes virtuelles (*Virtual Tabletop*).
+
+== Les Genres Populaires ==
+
+Le JDR s'adapte à tous les thèmes de la fiction :
+* '''La Fantasy et le Médiéval-Fantastique''' : Le genre le plus célèbre, popularisé par des jeux comme [[Dungeons & Dragons]].
+* '''La Science-Fiction''' : Exploration spatiale, cyberpunk ou space opera.
+* '''L'Horreur et le Fantastique Contemporain''' : Enquêtes occultes et survie face à l'inconnu (comme [[L'Appel de Cthulhu]]).
+
+== Voir aussi ==
+* [[Création de personnage]]
+* [[Système de règles]]
+* [[Lexique du JDR]]
+
