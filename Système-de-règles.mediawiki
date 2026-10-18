@@ -26,3 +26,9 @@ Les systèmes narratifs cherchent à limiter les calculs pour favoriser le déro
 Certains jeux suppriment totalement le hasard. Ils sont généralement orientés vers l’interprétation et la psychologie des personnages, comme ''Ambre''.
 * '''Principe :''' aucune donnée aléatoire n’intervient dans la résolution des actions.
 * '''Résolution :''' les valeurs des personnages sont comparées directement, et le plus élevé l’emporte. Dans ''Ambre'', ces valeurs sont attribuées lors d’une phase de création de personnage fondée sur des enchères entre joueurs. Les décisions du MJ et des joueurs jouent ensuite un rôle important dans l’issue des conflits.
+
+== Sources et références ==
+* ''Dungeons & Dragons'' – Manuel des joueurs (règles du système d20).
+* ''Shadowrun'' – Livres de règles officiels (système de réserve de dés / dice pool).
+* ''Powered by the Apocalypse (PbtA)'' / ''Fate'' – Ouvrages théoriques et ludiques sur les systèmes narratifs.
+* ''Ambre (Lignages d'Ambre)'' – Jeu de rôle sans dés inspiré de l'œuvre de Roger Zelazny.
