@@ -4,7 +4,9 @@ Le JDR a ces propres principaux '''termes''', '''expressions''' et '''abréviati
 
 [https://jdr-mania.com/le-grand-lexique-du-jeu-de-role/ Plus de détails sur le lexique]
 
-[[File:Etes-vous-pret-JDR-Mania-JPG-768x708.jpg|thumb|300px|Présentation du jeu de rôle par JDR-Mania.]]
+
+[[https://github.com/ilias-12/Jdr-world/blob/main/Etes-vous-pret-JDR-Mania-JPG-768x708.jpg|alt=Présentation du jeu de rôle par JDR-Mania.]]
+
 
 
 == Les rôles des joueurs ==
