@@ -1,15 +1,28 @@
-== Les systèmes de Règles dans le JDR ==
+== Systèmes de règles dans le jeu de rôle sur table ==
 
-Les règles d'un jeu de rôle constituent la machinerie invisible qui permet de trancher les situations d'incertitude et de déterminer si les actions des personnages réussissent ou échouent. Il existe de grandes familles de systèmes.
+Un système de règles est l’ensemble des conventions qui permettent, dans un jeu de rôle sur table (JDR), de déterminer le résultat d’une action dont l’issue est incertaine. Il encadre la manière dont les joueurs et le meneur de jeu (MJ) décident si un personnage réussit ou échoue, et dans quelle mesure. Les systèmes existants se distinguent principalement par leur source d’aléatoire (type de dés, absence de dés) et par la façon dont ils interprètent un résultat.
 
-=== 1. Le Système d20 ===
-* '''Principe :''' C'est le système le plus célèbre , notamment utilisé dans [[ Dungeons & Dragons]].
-* '''Mécanique :''' On lance un dé à 20 faces et on y ajoute un modificateur de compétence.
-* '''Résolution :''' Le total doit dépasser ou égaler un Seuil de Difficulté fixé par le Maître du jeu.
+=== Le système d20 ===
+Le système d20 repose sur l’utilisation d’un dé à vingt faces. Il est surtout associé à [[Dungeons & Dragons]].
+* '''Principe :''' le joueur lance un dé à vingt faces et ajoute au résultat un modificateur, qui dépend des caractéristiques et des compétences de son personnage.
+* '''Résolution :''' le total obtenu est comparé à un degré de difficulté (DD) fixé par le MJ en fonction de la situation. Si le total est supérieur ou égal au DD, l’action réussit ; sinon, elle échoue.
 
-=== 2. Le système de Pool de Dés ===
-* '''Principe :''' L'expertise d'un personnage se traduit par un nombre de dés à lancer en même temps.
-* '''Mécanique :''' On assemble un nombre de dés proportionnel à sa compétence et sa caractéristique.
-* '''Résolution :''' Chaque dé dépassant un chiffre cible compte comme un succès.
+=== Le système de réserve de dés ===
+Dans un système de réserve de dés (en anglais ''dice pool''), la compétence d’un personnage détermine le nombre de dés lancés simultanément.
+* '''Principe :''' plus le personnage est expérimenté dans un domaine, plus la réserve est importante, ce qui augmente ses chances d’obtenir des succès.
+* '''Constitution de la réserve :''' le nombre de dés est généralement obtenu en additionnant une caractéristique et une compétence.
+* '''Résolution :''' chaque dé dont le résultat atteint ou dépasse une valeur cible est comptabilisé comme un succès. Le nombre total de succès mesure la qualité de la réussite. Par exemple, dans ''Shadowrun'', un dé à six faces compte comme un succès lorsqu’il affiche 5 ou 6.
 
-=== 3. Les systèmes narratifs
+=== Les systèmes narratifs ===
+Les systèmes narratifs cherchent à limiter les calculs pour favoriser le déroulement de l’histoire. Ils permettent d’obtenir des résultats nuancés plutôt qu’un simple « réussi » ou « raté ». Parmi les exemples courants figurent [[Fate]] et [[PbtA]] (Powered by the Apocalypse).
+* '''Principe :''' le résultat du jet influence directement la suite du récit, au-delà de la réussite ou de l’échec de l’action.
+* '''Exemple de PbtA :''' le jet se fait avec deux dés à six faces et produit trois issues possibles :
+* Une réussite complète, où le personnage obtient ce qu’il souhaite.
+* Une réussite partielle, accompagnée d’une complication ou d’un choix difficile.
+* Un échec, qui expose le personnage à un danger et donne au MJ l’initiative pour relancer l’histoire.
+* '''Cas de Fate :''' ce système utilise des dés spéciaux et classe les résultats sur une échelle de degrés de réussite.
+
+=== Les systèmes sans dés ===
+Certains jeux suppriment totalement le hasard. Ils sont généralement orientés vers l’interprétation et la psychologie des personnages, comme ''Ambre''.
+* '''Principe :''' aucune donnée aléatoire n’intervient dans la résolution des actions.
+* '''Résolution :''' les valeurs des personnages sont comparées directement, et le plus élevé l’emporte. Dans ''Ambre'', ces valeurs sont attribuées lors d’une phase de création de personnage fondée sur des enchères entre joueurs. Les décisions du MJ et des joueurs jouent ensuite un rôle important dans l’issue des conflits.
