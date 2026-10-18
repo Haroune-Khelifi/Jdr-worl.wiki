@@ -2,20 +2,40 @@
 
 Le JDR a ces propres principaux '''termes''', '''expressions''' et '''abrévations''' utilisés par les joueurs et les maîtres du jeu. Que ce soit les débutants ou les joueurs expérimentés !
 
-
+[https://jdr-mania.com/le-grand-lexique-du-jeu-de-role/ Plus de détails sur le lexique]
 
 == Les rôles des joueurs ==
 
+; Personnage joueur (PJ)
+: Personnage incarné et contrôlé par un joueur au cours d'une partie.
+
+; Personnage non-joueur (PNJ)
+: Personnage généralement contrôlé par le meneur de jeu, qui peut intervenir dans l'histoire comme allié, adversaire ou simple figurant.
+
+; Meneur de jeu (MJ)
+: Participant chargé de présenter le monde, de faire intervenir les personnages non-joueurs et d'arbitrer les règles.
 
 
+== Les aventures et les scénarios ==
+
+; Scénario
+: Trame d'une aventure proposant des situations, des personnages et des événements.
+
+; Campagne
+: Suite de séances liées entre elles par une histoire ou un univers commun.
+
+; One-shot
+: Aventure conçue pour être jouée en une seule séance.
 
 
+== Les règles et les mécaniques ==
 
+; Jet de dés
+: Lancer de dés utilisé pour déterminer le résultat d'une action lorsque son issue est incertaine.
 
+; Initiative
+: Donnée qui sert à déterminer l’ordre d’action des personnages lorsqu’une situation nécessite d’être décomposée avec précision (souvent lors d’un combat, où les participants agissent au tour par tour).
 
+; Points de vie (PV)
+: Valeur représentant la santé ou la capacité d'un personnage à résister aux blessures, selon le système utilisé.
 
-
-
-
-
-[https://jdr-mania.com/le-grand-lexique-du-jeu-de-role/ Source du Lexique]
