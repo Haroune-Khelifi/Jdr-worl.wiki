@@ -22,13 +22,12 @@ Les systèmes narratifs cherchent à limiter les calculs pour favoriser le déro
 * Un échec, qui expose le personnage à un danger et donne au MJ l’initiative pour relancer l’histoire.
 * '''Cas de Fate :''' ce système utilise des dés spéciaux et classe les résultats sur une échelle de degrés de réussite.
 
-=== Les systèmes sans dés ===
+=== Leurs systèmes sans dés ===
 Certains jeux suppriment totalement le hasard. Ils sont généralement orientés vers l’interprétation et la psychologie des personnages, comme ''Ambre''.
 * '''Principe :''' aucune donnée aléatoire n’intervient dans la résolution des actions.
 * '''Résolution :''' les valeurs des personnages sont comparées directement, et le plus élevé l’emporte. Dans ''Ambre'', ces valeurs sont attribuées lors d’une phase de création de personnage fondée sur des enchères entre joueurs. Les décisions du MJ et des joueurs jouent ensuite un rôle important dans l’issue des conflits.
 
 == Sources et références ==
-* ''Dungeons & Dragons'' – Manuel des joueurs (règles du système d20).
-* ''Shadowrun'' – Livres de règles officiels (système de réserve de dés / dice pool).
-* ''Powered by the Apocalypse (PbtA)'' / ''Fate'' – Ouvrages théoriques et ludiques sur les systèmes narratifs.
-* ''Ambre (Lignages d'Ambre)'' – Jeu de rôle sans dés inspiré de l'œuvre de Roger Zelazny.
+* [https://www.dungeonsanddragons.com/ Dungeons & Dragons] – Site officiel du jeu de référence du système d20.
+* [https://shadowrun-jdr.fr/ Shadowrun JDR] – Portail francophone de référence pour le système de réserve de dés (dice pool).
+* [https://www.pbta.fr/ Powered by the Apocalypse (PbtA)] – Site communautaire et ressources sur les systèmes narratifs.
