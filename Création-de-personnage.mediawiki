@@ -1,1 +1,84 @@
-test
+
+== Qu'est-ce que la création de personnage ? ==
+
+La '''création de personnage''' est une étape importante du jeu de rôle. Elle consiste à imaginer et à définir le personnage fictif que le joueur incarnera durant ses aventures.
+
+Ce personnage, appelé '''[https://fr.wikipedia.org/wiki/Personnage_joueur personnage joueur (PJ)]''', possède généralement une identité, une personnalité, des capacités et une histoire.
+
+Chaque jeu de rôle possède ses propres méthodes de création. Cependant, plusieurs étapes sont communes à de nombreux systèmes.
+
+== Définir l'identité du personnage ==
+
+La première étape consiste à imaginer qui sera notre personnage.
+
+Pour cela, le joueur peut définir plusieurs éléments :
+
+* '''Son identité''' : son nom, son âge et son apparence.
+* '''Son origine''' : son lieu de naissance, son milieu social ou son espèce selon l'univers.
+* '''Sa personnalité''' : ses qualités, ses défauts et ses habitudes.
+* '''Ses motivations''' : ses objectifs et les raisons qui le poussent à partir à l'aventure.
+
+Ces éléments permettent de construire un personnage cohérent et intéressant à interpréter.
+
+== Déterminer ses capacités ==
+
+Selon le système de jeu, le personnage possède différentes '''caractéristiques et compétences''' qui représentent ses aptitudes.
+
+Elles peuvent notamment concerner :
+
+* '''Les capacités physiques''' : force, agilité ou endurance.
+* '''Les capacités mentales''' : intelligence, perception ou connaissances.
+* '''Les capacités sociales''' : persuasion, charisme ou intimidation.
+
+Certains jeux proposent également de choisir une classe, un métier ou des capacités particulières.
+
+Ces éléments sont définis selon les règles du jeu utilisé.
+
+Pour en apprendre davantage, consultez [[Système de règles]].
+
+== Créer son histoire ==
+
+L'histoire personnelle d'un personnage est souvent appelée '''background'''.
+
+Elle permet d'expliquer son passé, ses relations et ses motivations.
+
+Un personnage peut, par exemple, être un ancien soldat cherchant à se racheter, un explorateur en quête de découvertes ou un simple marchand souhaitant changer de vie.
+
+Cette histoire n'a pas besoin d'être longue. Quelques lignes peuvent suffire à donner de la profondeur au personnage.
+
+== La fiche de personnage ==
+
+La '''fiche de personnage''' rassemble les informations nécessaires pour jouer.
+
+Elle contient généralement :
+
+* L'identité du personnage.
+* Ses caractéristiques et compétences.
+* Ses capacités particulières.
+* Son équipement.
+* Les informations utiles à son interprétation.
+
+Son contenu varie selon le système de jeu.
+
+Cette fiche évolue généralement au cours de l'aventure en fonction des expériences et des choix du personnage.
+
+== Conclusion ==
+
+La création de personnage permet à chaque joueur de donner vie à un individu fictif possédant ses propres capacités, ambitions et défauts.
+
+Il n'est pas nécessaire de créer un personnage parfait ou extrêmement puissant.
+
+'''L'essentiel est de créer un personnage que l'on prend plaisir à incarner et qui peut participer à une aventure collective.'''
+
+== Sources et références ==
+
+* [https://fr.wikipedia.org/wiki/Personnage_joueur Wikipédia - Personnage joueur]
+* [https://fr.wikipedia.org/wiki/Jeu_de_rôle_sur_table Wikipédia - Jeu de rôle sur table]
+* [https://fr.wikipedia.org/wiki/Donjons_et_Dragons Wikipédia - Donjons et Dragons]
+
+== Voir aussi ==
+
+* [[Présentation jdr|Présentation du JDR]]
+* [[Histoire et la chronologie du JDR]]
+* [[Système de règles]]
+* [[Lexique du JDR]]
